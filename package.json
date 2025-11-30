@@ -1,0 +1,14 @@
+{
+  "name": "docker-jenkins-demo2",
+  "version": "1.0.0",
+  "description": "Second demo app for Docker + Jenkins CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Akshita",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
